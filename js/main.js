@@ -18,6 +18,7 @@ const I18N = {
     loadingMenu: "چاوەڕوان بە...",
     errorLoading: "هەڵەیەک ڕوویدا لە بارکردنی مینیۆ.",
     langLabel: "کوردی",
+    scanQr: "سکان بکە بۆ مینیۆ",
   },
   ar: {
     dir: "rtl",
@@ -33,6 +34,7 @@ const I18N = {
     loadingMenu: "يرجى الانتظار...",
     errorLoading: "حدث خطأ أثناء تحميل القائمة.",
     langLabel: "عربي",
+    scanQr: "امسح لعرض القائمة",
   },
   en: {
     dir: "ltr",
@@ -48,6 +50,7 @@ const I18N = {
     loadingMenu: "Loading menu...",
     errorLoading: "An error occurred while loading the menu.",
     langLabel: "English",
+    scanQr: "Scan to view menu",
   },
 };
 
