@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60" fill="none" stroke="#c9a96a" stroke-width="1.5">
+  <path d="M10 50h80V20l-40-15-40 15v30z"/>
+  <path d="M30 50V30"/>
+  <path d="M50 50V30"/>
+  <path d="M70 50V30"/>
+  <path d="M20 35h10"/>
+  <path d="M40 35h10"/>
+  <path d="M60 35h10"/>
+  <path d="M20 45h10"/>
+  <path d="M40 45h10"/>
+  <path d="M60 45h10"/>
+  <path d="M50 10V5"/>
+</svg>

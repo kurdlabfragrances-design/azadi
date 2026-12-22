@@ -1,0 +1,179 @@
+{
+  "contact": {
+    "address": { "ku": "", "ar": "", "en": "" },
+    "phone": { "ku": "", "ar": "", "en": "" },
+    "instagram": { "ku": "", "ar": "", "en": "" },
+    "facebook": { "ku": "", "ar": "", "en": "" }
+  },
+  "categories": [
+    {
+      "id": "food",
+      "icon": "kurdish",
+      "name": { "ku": "خواردنت سه ره كى", "ar": "أكلات كردية", "en": "Kurdish Food" }
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": { "ku": "مریشکی بریان", "ar": "دجاج مشوي", "en": "Roasted Chicken" },
+      "price": 12000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/chicken.jpg",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": { "ku": "کباب عێراقی", "ar": "كباب عراقي", "en": "Iraqi Kebab" },
+      "price": 10000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/kebab.jpg",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": { "ku": "مەشویاتی تیکەل", "ar": "مشاوي مشكلة", "en": "Mixed Grill" },
+      "price": 16000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/mixed.jpg",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": { "ku": "مەنسەف", "ar": "منسف", "en": "Mansaf" },
+      "price": 15000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/mansaf.jpg",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": { "ku": "قوزی", "ar": "قوزي", "en": "Quzi" },
+      "price": 14000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/quzi.jpg",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": { "ku": "دۆلمە", "ar": "دولمة", "en": "Dolma" },
+      "price": 8000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/dolma.jpg",
+      "available": true
+    },
+    {
+      "id": 7,
+      "name": { "ku": "کوبە", "ar": "كبة", "en": "Kibbeh" },
+      "price": 7000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/kibbeh.jpg",
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": { "ku": "قەلپای کوردی", "ar": "قلباي كردي", "en": "Kurdish Qalpai" },
+      "price": 9000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/qalpai.jpg",
+      "available": true
+    },
+    {
+      "id": 9,
+      "name": { "ku": "شاورمە", "ar": "شاورما", "en": "Shawarma" },
+      "price": 8000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/shawarma.jpg",
+      "available": true
+    },
+    {
+      "id": 10,
+      "name": { "ku": "کوتلک", "ar": "كوتلك", "en": "Kutilk" },
+      "price": 12000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/kibbeh.jpg",
+      "available": true
+    },
+    {
+      "id": 11,
+      "name": { "ku": "بەرەشێل", "ar": "برشيل", "en": "Breshel" },
+      "price": 9000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/dolma.jpg",
+      "available": true
+    },
+    {
+      "id": 12,
+      "name": { "ku": "پاتیلە", "ar": "باتيلا", "en": "Patila" },
+      "price": 11000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/mansaf.jpg",
+      "available": true
+    },
+    {
+      "id": 13,
+      "name": { "ku": "شوربە", "ar": "شوربة", "en": "Soup" },
+      "price": 5000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/chicken.jpg",
+      "available": true
+    },
+    {
+      "id": 14,
+      "name": { "ku": "بیریان", "ar": "بريان", "en": "Biryani" },
+      "price": 13000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/quzi.jpg",
+      "available": true
+    },
+    {
+      "id": 15,
+      "name": { "ku": "شیرینەخ", "ar": "شيرينخ", "en": "Shirinex" },
+      "price": 7000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/qalpai.jpg",
+      "available": true
+    },
+    {
+      "id": 16,
+      "name": { "ku": "سەلاکە", "ar": "سلقة", "en": "Salaka" },
+      "price": 8500,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/mixed.jpg",
+      "available": true
+    },
+    {
+      "id": 17,
+      "name": { "ku": "خەتە", "ar": "خاتة", "en": "Khata" },
+      "price": 9500,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/kebab.jpg",
+      "available": true
+    },
+    {
+      "id": 18,
+      "name": { "ku": "فەرەنج", "ar": "فرنج", "en": "Faranj" },
+      "price": 10000,
+      "currency": "IQD",
+      "category": "food",
+      "image": "images/food/chicken.jpg",
+      "available": true
+    }
+  ]
+}
