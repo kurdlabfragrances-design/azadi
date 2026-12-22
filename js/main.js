@@ -10,7 +10,7 @@ const I18N = {
     title: "مطعم ئازادی 2 | Digital Menu",
     restaurantName: "مطعم ئازادی 2",
     digitalMenu: "Digital Menu",
-    welcomeTitle: "بەخێربێن بۆ مطعم ئازادی 2",
+    welcomeTitle: "بەخێربێن بۆ خارنکەها ئازادی 2",
     welcomeSubtitle: "Discover our delicious menu",
     thankYou: "Thank you for visiting",
     emptyCategory: "لەم بەشەدا خواردن نییە.",
